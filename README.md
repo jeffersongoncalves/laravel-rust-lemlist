@@ -2,6 +2,10 @@
 
 # Laravel Rust lemlist
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lemlist?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lemlist/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lemlist/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lemlist/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lemlist?style=flat-square)](LICENSE.md)
+
 [lemlist](https://www.lemlist.com/) API client for [Laravel for Rust](https://laravel.com/rust): team, campaigns (stats, export), leads, unsubscribes, activities and webhooks.
 
 Rust port of [jeffersongoncalves/laravel-lemlist](https://github.com/jeffersongoncalves/laravel-lemlist). Unsubscribes, activities and webhooks sit on the client (`unsubscribe`, `activities`, `create_webhook`).
