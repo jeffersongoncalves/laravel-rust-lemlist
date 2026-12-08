@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-lemlist](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-lemlist = { git = "https://github.com/jeffersongoncalves/laravel-rust-lemlist" }
+laravel-rust-lemlist = "0.1"
 ```
 
 ```rust
